@@ -38,7 +38,7 @@ requestForm.addEventListener('submit', event => {
     room: requestRoom.value,
     item: document.getElementById('reqItem').value.trim(),
     priority: document.getElementById('reqPriority').value,
-    assignee: requestStaff.value,
+    checkstaff: requestStaff.value,
     status: 'Pending',
     time: 'Just now'
   });

@@ -496,6 +496,7 @@ select.sm {
 }
 
 button.secondary {
+  margin-bottom: 0.3rem;
   background: var(--primary);
 }
 

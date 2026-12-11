@@ -4,12 +4,12 @@ const DEFAULT_DATA = {
   rooms: [
     { number: '101', floor: 1, type: 'Standard', status: 'Clean', checkstaff: 'Abhiram', notes: 'Ready for check-in', checklist: [true, true, true, true] },
     { number: '102', floor: 1, type: 'Standard', status: 'Dirty', checkstaff: 'Abhiram', notes: 'Guest checked out 10:00 AM', checklist: [false, false, false, false] },
-    { number: '103', floor: 1, type: 'Deluxe', status: 'Occupied', checkstaff: 'Abhiram', notes: 'Do Not Disturb until 2 PM', checklist: [true, true, false, true] },
+    { number: '103', floor: 1, type: 'Deluxe', status: 'Occupied', checkstaff: 'Chong Chi Yee', notes: 'Do Not Disturb until 2 PM', checklist: [true, true, false, true] },
     { number: '104', floor: 1, type: 'Suite', status: 'Out-of-Order', checkstaff: 'Unassigned', notes: 'AC leaking water', checklist: [false, false, false, false] },
-    { number: '201', floor: 2, type: 'Standard', status: 'Inspected', checkstaff: 'Abhiram', notes: 'VIP arrival at 3 PM', checklist: [true, true, true, true] },
+    { number: '201', floor: 2, type: 'Standard', status: 'Inspected', checkstaff: 'Chong Chi Yee', notes: 'VIP arrival at 3 PM', checklist: [true, true, true, true] },
     { number: '202', floor: 2, type: 'Deluxe', status: 'Dirty', checkstaff: 'Abhiram', notes: 'Needs deep carpet vacuum', checklist: [false, false, false, false] },
-    { number: '203', floor: 2, type: 'Deluxe', status: 'Clean', checkstaff: 'Abhiram', notes: 'Standard turndown done', checklist: [true, true, true, true] },
-    { number: '204', floor: 2, type: 'Suite', status: 'Occupied', checkstaff: 'Abhiram', notes: 'Extra towels requested', checklist: [true, true, true, false] }
+    { number: '203', floor: 2, type: 'Deluxe', status: 'Clean', checkstaff: 'Rohan', notes: 'Standard turndown done', checklist: [true, true, true, true] },
+    { number: '204', floor: 2, type: 'Suite', status: 'Occupied', checkstaff: 'Rohan', notes: 'Extra towels requested', checklist: [true, true, true, false] }
   ],
   staff: [
     { id: 'S1', name: 'Abhiram', role: 'Senior Attendant', shift: 'Morning (07:00 - 15:00)', status: 'On Duty' },
@@ -29,12 +29,12 @@ const DEFAULT_DATA = {
     { id: 'I5', name: 'Slippers (Pairs)', category: 'Amenities', stock: 35, min: 25 }
   ],
   maintenance: [
-    { id: 'M1', room: '104', issue: 'AC unit leaking condensation onto carpet', severity: 'Urgent', status: 'Open', reportedAt: '2026-11-25 08:30' },
-    { id: 'M2', room: '201', issue: 'Bathroom vanity bulb flickering', severity: 'Low', status: 'Resolved', reportedAt: '2026-11-24 16:15' }
+    { id: 'M1', room: '104', issue: 'AC unit leaking condensation onto carpet', severity: 'Urgent', status: 'Open', reportedAt: '25/11/2026 08:30:00' },
+    { id: 'M2', room: '201', issue: 'Bathroom vanity bulb flickering', severity: 'Low', status: 'Resolved', reportedAt: '25/11/2026 16:15:00' }
   ],
   guestRequests: [
-    { id: 'G1', room: '204', item: '2 Extra Bath Towels & Feather Pillow', priority: 'Normal', checkstaff: 'Diana', status: 'Pending', time: '10 mins ago' },
-    { id: 'G2', room: '103', item: 'Baby Cot Setup', priority: 'Urgent', checkstaff: 'Alice', status: 'Pending', time: '4 mins ago' }
+    { id: 'G1', room: '204', item: '2 Extra Bath Towels & Feather Pillow', priority: 'Normal', checkstaff: 'Abhiram', status: 'Pending', time: '10 mins ago' },
+    { id: 'G2', room: '103', item: 'Baby Cot Setup', priority: 'Urgent', checkstaff: 'Abhiram', status: 'Pending', time: '4 mins ago' }
   ]
 };
 

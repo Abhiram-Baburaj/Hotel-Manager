@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Reports - Hotel Housekeeping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+      <main class="main-content">
+        <div class="form-row" style="justify-content:space-between;">
+          <button class="danger" id="resetData" type="button">Reset all demo data</button>
+        </div>
+
+        <div class="grid" id="reportSummary"></div>
+
+        <div class="card">
+          <h3 style="color:var(--text);margin-bottom:0.75rem;">Room Status Chart</h3>
+          <div id="barChart"></div>
+        </div>
+      </main>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages/reports.js"></script>
+</body>
+</html>

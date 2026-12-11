@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Tasks - Hotel Housekeeping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+      <main class="main-content">
+        <div class="card" style="margin-bottom:1.25rem;">
+          <h3 style="color:var(--text);margin-bottom:0.75rem;">Assign New Task</h3>
+          <form id="taskForm" class="form-row">
+            <select id="taskRoom" required></select>
+            <select id="taskStaff" required></select>
+            <select id="taskPriority">
+              <option value="Normal">Normal Priority</option>
+              <option value="High">High Priority</option>
+            </select>
+            <input type="text" id="taskNote" placeholder="Instructions (e.g., VIP check-in)" required style="flex:1;">
+            <button type="submit">Assign Task</button>
+          </form>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Assigned To</th>
+                <th>Priority</th>
+                <th>Instructions</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="taskTable"></tbody>
+          </table>
+        </div>
+      </main>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages/tasks.js"></script>
+</body>
+</html>

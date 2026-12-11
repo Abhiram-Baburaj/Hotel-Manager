@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guest Requests - Hotel Housekeeping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+      <main class="main-content">
+        <div class="card" style="margin-bottom:1.25rem;">
+          <h3 style="color:var(--text);margin-bottom:0.75rem;">Log Guest Request</h3>
+          <form id="reqForm" class="form-row">
+            <select id="reqRoom" required></select>
+            <input type="text" id="reqItem" placeholder="Request details (e.g., Extra pillows)" required style="flex:1;">
+            <select id="reqPriority">
+              <option value="Normal">Normal</option>
+              <option value="Urgent">Urgent</option>
+            </select>
+            <select id="reqStaff"></select>
+            <button type="submit">Log Request</button>
+          </form>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Request</th>
+                <th>Priority</th>
+                <th>Runner</th>
+                <th>Logged</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="reqTable"></tbody>
+          </table>
+        </div>
+      </main>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages/guest-requests.js"></script>
+</body>
+</html>

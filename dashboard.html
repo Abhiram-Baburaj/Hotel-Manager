@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Hotel Housekeeping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <main class="main-content">
+      <div class="dashboard-header">
+        <div>
+          <h1>Housekeeping overview</h1>
+        </div>
+        <div class="header-actions">
+          <a href="rooms.html" class="btn-outline">View all rooms</a>
+          <a href="tasks.html" class="btn-primary">Manage tasks</a>
+        </div>
+      </div>
+
+      <div style="border: 1px solid var(--inspected);border-radius: 10px;">
+        <!-- KPI Summary Cards -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Dirty</span>
+            <span class="kpi-value status-dirty" id="count-dirty">0</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Occupied</span>
+            <span class="kpi-value status-progress" id="count-occupied">0</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Cleaned</span>
+            <span class="kpi-value status-clean" id="count-clean">0</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Inspected and ready</span>
+            <span class="kpi-value status-inspected" id="count-inspected">0</span>
+          </div>
+        </div>
+
+        <!-- Main Workspace Container -->
+        <div class="main-content-container">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Room queue</h2>
+              <div class="queue-controls">
+
+                <div class="filter-group" id="roomFilters">
+                  <button class="filter-pill active" type="button" data-status="ALL">All</button>
+                  <button class="filter-pill" type="button" data-status="Dirty">Dirty</button>
+                  <button class="filter-pill" type="button" data-status="Occupied">Occupied</button>
+                  <button class="filter-pill" type="button" data-status="Clean">Clean</button>
+                  <button class="filter-pill" type="button" data-status="Inspected">Inspected</button>
+                  <button class="filter-pill" type="button" data-status="Out-of-Order">Out of order</button>
+                </div>
+
+                <label class="sort-control" for="queueSort">Sort
+                  <select id="queueSort">
+                    <option value="room-asc">Room: low to high</option>
+                    <option value="room-desc">Room: high to low</option>
+                  </select>
+                </label>
+
+              </div>
+            </div>
+
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Room</th>
+                    <th>Type</th>
+                    <th>Assigned Staff</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="room-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+  </div>
+  <script src="js/layout.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maintenance - Hotel Housekeeping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+      <main class="main-content">
+        <div class="card" style="margin-bottom:1.25rem;">
+          <h3 style="color:var(--text);margin-bottom:0.75rem;">Report Maintenance Issue</h3>
+          <form id="maintForm" class="form-row">
+            <select id="maintRoom" required></select>
+            <select id="maintImportance">
+              <option value="Normal">Normal Importance</option>
+              <option value="Urgent">Urgent (Sets Room OOO)</option>
+            </select>
+            <input type="text" id="maintIssue" placeholder="Describe fault (e.g., Broken shower head)" required style="flex:1;">
+            <button type="submit">Log Ticket</button>
+          </form>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Issue Description</th>
+                <th>Severity</th>
+                <th>Reported</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="maintTable"></tbody>
+          </table>
+        </div>
+      </main>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages/maintenance.js"></script>
+</body>
+</html>

@@ -29,8 +29,8 @@ const DEFAULT_DATA = {
     { id: 'I5', name: 'Slippers (Pairs)', category: 'Amenities', stock: 35, min: 25 }
   ],
   maintenance: [
-    { id: 'M1', room: '104', issue: 'AC unit leaking condensation onto carpet', severity: 'Urgent', status: 'Open', reportedAt: '25/11/2026 08:30:00' },
-    { id: 'M2', room: '201', issue: 'Bathroom vanity bulb flickering', severity: 'Low', status: 'Resolved', reportedAt: '25/11/2026 16:15:00' }
+    { id: 'M1', room: '104', issue: 'AC unit leaking condensation onto carpet', severity: 'Urgent', status: 'Open', reportedAt: '25/11/2026 08:30:00 AM' },
+    { id: 'M2', room: '201', issue: 'Bathroom vanity bulb flickering', severity: 'Low', status: 'Resolved', reportedAt: '25/11/2026 16:15:00 PM' }
   ],
   guestRequests: [
     { id: 'G1', room: '204', item: '2 Extra Bath Towels & Feather Pillow', priority: 'Normal', checkstaff: 'Abhiram', status: 'Pending', time: '10 mins ago' },

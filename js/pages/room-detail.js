@@ -33,7 +33,7 @@ function loadRoom(roomNumber) {
     </div>
     <section class="checklist-section"><strong>Housekeeping checklist</strong>${checks}</section>
     <div class="form-row detail-actions">
-      <input type="text" id="roomNotes" value="${escapeHTML(room.notes)}" placeholder="Room notes..." aria-label="Room notes">
+      <input type="text" id="roomNotes" value="${escapeHTML(room.notes)}" placeholder="Room notes...">
       <button type="button" data-action="save-notes">Save notes</button>
       <button type="button" data-action="mark-inspected">Approve and inspect</button>
     </div>

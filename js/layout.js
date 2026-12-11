@@ -36,12 +36,11 @@ function initLayout(pageTitle) {
 
   const topbar = document.createElement('nav');
   topbar.className = 'topbar';
-  topbar.setAttribute('aria-label', 'Primary navigation');
   topbar.innerHTML = `
     <div class="topbar-header"><h2>${escapeHTML(pageTitle)}</h2></div>
     <ul class="nav-links">${navHtml}</ul>
     <div class="topbar-footer">
-      <strong>${escapeHTML(user.name || 'Supervisor')}</strong>
+      <strong>${user.name || 'Supervisor'}</strong>
       <button class="logout-button" type="button">Log out</button>
     </div>
   `;

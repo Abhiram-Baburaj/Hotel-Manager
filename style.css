@@ -76,6 +76,18 @@ body {
   border-radius: 4px;
 }
 
+.login-submit {
+  margin-top: 0.75rem;
+  width: 90%;
+  border-radius: 4px;
+  box-sizing: content-box;
+  transition: all 0.2s ease-in-out;
+}
+
+.login-submit:hover {
+  transform: scale(1.05);
+}
+
 .login-input-border {
   border: 1px solid var(--border);
 }
@@ -105,6 +117,11 @@ button {
   cursor: pointer;
   font-weight: 500;
   font-family: inherit;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  transform: scale(1.05);
 }
 
 /* Main Container */
@@ -185,7 +202,7 @@ button {
 }
 
 .nav-links a:hover {
-  transform: translateY(-1px);
+  transform: translateY(-5px);
 }
 
 /* User & Logout Area */
@@ -195,6 +212,13 @@ button {
   gap: 0.85rem;
   font-size: 0.9rem;
   color: var(--text);
+}
+.topbar-footer .logout-button {
+  transition: all 0.2s ease-in-out;
+}
+
+.topbar-footer .logout-button:hover {
+  transform: scale(1.05);
 }
 
 .topbar-footer button {
@@ -212,7 +236,6 @@ button {
   background: var(--error);
   transform: translateY(-1px);
 }
-
 /* Main Content Area */
 .main-content {
   width: 92%;
@@ -268,6 +291,7 @@ button {
 
 .btn-outline:hover {
   background: var(--surface);
+  transform: scale(1.05);
 }
 
 .btn-primary {
@@ -278,6 +302,7 @@ button {
 
 .btn-primary:hover {
   background: var(--accent-hover);
+  transform: scale(1.05);
 }
 
 /* KPI Summary Grid */

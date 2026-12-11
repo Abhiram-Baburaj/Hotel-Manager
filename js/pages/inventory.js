@@ -14,7 +14,7 @@ function renderInventory() {
       <td>${item.min}</td>
       <td><span class="badge ${lowStock ? 'Urgent' : 'Adequate'}">${lowStock ? 'Low stock' : 'Adequate'}</span></td>
       <td>
-        <button class="sm secondary" type="button" data-stock-change="-1" data-item-id="${escapeHTML(item.id)}" aria-label="Use one ${escapeHTML(item.name)}">-1</button>
+        <button class="sm secondary" type="button" data-stock-change="-1" data-item-id="${escapeHTML(item.id)}">-1</button>
         <button class="sm" type="button" data-stock-change="5" data-item-id="${escapeHTML(item.id)}">+5 restock</button>
       </td>
     </tr>`;

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Roster - Hotel Housekeeping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+      <div class="main-content">
+        <div class="card" style="margin-bottom:1.25rem;">
+          <h2 style="color:var(--text);margin-bottom:0.75rem;">Add Employee</h2>
+          <form id="staffForm" class="form-row">
+            <input id="staffName" type="text" placeholder="Employee name" required>
+            <input id="staffRole" type="text" placeholder="Role" required>
+            <select id="staffShift">
+              <option value="Morning (07:00 - 15:00)">Morning (07:00 - 15:00)</option>
+              <option value="Evening (15:00 - 23:00)">Evening (15:00 - 23:00)</option>
+              <option value="Night (23:00 - 07:00)">Night (23:00 - 07:00)</option>
+            </select>
+            <button type="submit">Add Employee</button>
+          </form>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Shift</th>
+                <th>Assigned Rooms</th>
+                <th>Shift Status</th>
+                <th>Toggle Status</th>
+                <th style="text-align: center;">Action</th>
+              </tr>
+            </thead>
+            <tbody id="staffTable"></tbody>
+          </table>
+        </div>
+      </div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages/staff.js"></script>
+</body>
+</html>

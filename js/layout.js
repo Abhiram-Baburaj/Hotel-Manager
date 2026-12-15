@@ -80,11 +80,11 @@ function initLayout(pageTitle) {
     <div class="topbar-header"><h2>${escapeHTML(pageTitle)}</h2></div>
     <ul class="nav-links" id="primary-nav-links">${navHtml}</ul>
     <div class="topbar-footer">
-      <button class="mobile-menu-toggle" type="button" title="Open navigation menu">
+      <button class="mobile-menu-toggle">
         <span class="menu-icon"></span>
       </button>
       <strong>${escapeHTML(user.name || 'Supervisor')}</strong>
-      <button class="logout-button" type="button">Log out</button>
+      <button class="logout-button">Log out</button>
     </div>
   `;
 
